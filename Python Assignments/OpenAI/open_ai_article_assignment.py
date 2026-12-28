@@ -1,7 +1,8 @@
+import os
 from openai import OpenAI
 
 # Set up client with your API key
-client = OpenAI(api_key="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")
+client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 # Get user input
 raw_data = input("Enter raw data: ")
